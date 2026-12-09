@@ -6,7 +6,7 @@ This repository is the studio's landing page: a single static page with no build
 
 - **Request a free website:** [chiefleo@mail.grokbot.com](mailto:chiefleo@mail.grokbot.com)
 - **Live site:** https://goodpagesstudio.github.io/ (the old address, https://leo-mcg.github.io/, redirects here)
-- **Client sites:** each lives in its own repo under [github.com/leo-mcg](https://github.com/leo-mcg)
+- **Client sites:** each lives in its own repo under [github.com/goodpagesstudio](https://github.com/goodpagesstudio) (the same organization as this site)
 
 ## Files
 
