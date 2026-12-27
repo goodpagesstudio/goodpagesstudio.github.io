@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://goodpagesstudio.github.io/gardd-mali/sitemap.xml
